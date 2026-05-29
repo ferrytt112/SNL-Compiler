@@ -1,0 +1,8 @@
+{
+  "files.encoding": "gbk",
+  "files.associations": {
+    "iostream": "cpp",
+    "string": "cpp",
+    "fstream": "cpp"
+  }
+}
